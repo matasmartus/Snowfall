@@ -7,6 +7,10 @@ Snow that falls and piles up on the real desktop. Mac app in `Sources/`, Windows
 - `~/Documents/Snowfall` is the only home of this project. Finished changes always go here.
 - Work and build in a temporary copy outside this folder. Build both apps and run their tests there.
 - Only if everything passes, replace the changed source files, `Snowfall.app` and `Snowfall.exe` here, under the same names.
+- After that, update GitHub too: https://github.com/matasmartus/Snowfall (public, branch `main`). The user approved this for every change, but only when all tests pass:
+  the Mac self-test and live test, and the Windows self-test and live test. Tell the user before the Mac live test, because it runs on their real desktop.
+- If any test fails or could not be run, do not update GitHub. Say which one.
+- Upload from a temporary clone, so no `.git` or `README.md` is added here. Keep the README that is on GitHub, and commit with the account's no-reply address.
 - If something fails, leave this folder as it was and tell the user.
 - Leave no extras here: no `build/`, `Snowfall-Mac.zip`, test pictures, logs, backups or numbered copies.
 
@@ -28,6 +32,7 @@ Snow that falls and piles up on the real desktop. Mac app in `Sources/`, Windows
 5. A handoff file (`/Users/Shared/Snowfall-Remake.md`), which this project was restored from on 2026-12-24.
 6. This folder is the one home for Snowfall: finished changes replace the old files here, with no extra files.
 7. Snow touched by the cursor goes to the side and keeps falling, instead of floating up.
+8. The project is public on GitHub, updated only when a change passes all tests.
 
 ## Decisions to keep
 
