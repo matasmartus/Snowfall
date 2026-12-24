@@ -9,6 +9,8 @@ Snow that falls and piles up on the real desktop. Mac app in `Sources/`, Windows
 - Only if everything passes, replace the changed source files, `Snowfall.app` and `Snowfall.exe` here, under the same names.
 - After that, update GitHub too: https://github.com/matasmartus/Snowfall (public, branch `main`). The user approved this for every change, but only when all tests pass:
   the Mac self-test and live test, and the Windows self-test and live test. Tell the user before the Mac live test, because it runs on their real desktop.
+- Each GitHub update also replaces the two downloads in the `v1.2` release: `Snowfall.exe`, and `Snowfall-Mac.zip` made in a temporary folder with `ditto -c -k --keepParent Snowfall.app`.
+  Use `gh release upload v1.2 --clobber`. Keep both file names, because the Download section at the bottom of the GitHub README links to them.
 - If any test fails or could not be run, do not update GitHub. Say which one.
 - Upload from a temporary clone, so no `.git` or `README.md` is added here. Keep the README that is on GitHub, and commit with the account's no-reply address.
 - If something fails, leave this folder as it was and tell the user.

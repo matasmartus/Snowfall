@@ -32,3 +32,12 @@ If an older Snowfall is running, quit it first.
 ## Known limits
 
 The Windows version has only been tested in a simulator, not on a real PC. If no snow appears, turn on **Compatibility Drawing** in the snowflake menu near the clock.
+
+## Download
+
+| Your computer | Download | Then |
+| --- | --- | --- |
+| **Mac** (Apple silicon, macOS 14 or later) | **[Download for Mac](https://github.com/matasmartus/Snowfall/releases/latest/download/Snowfall-Mac.zip)** | Double-click the zip, then open `Snowfall.app` |
+| **Windows** (10 or 11) | **[Download for Windows](https://github.com/matasmartus/Snowfall/releases/latest/download/Snowfall.exe)** | Open `Snowfall.exe` |
+
+Your computer will show a warning the first time. [Opening it](#opening-it) explains what to do.
